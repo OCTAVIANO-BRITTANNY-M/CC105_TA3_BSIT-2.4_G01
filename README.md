@@ -1,4 +1,4 @@
- Smart City Infrastructure and Resource Management System
+
 **Course:** CC105 Data Structure - Terminal Assessment 3 (BSIT 2.4 - Group 01)  
 **Assigned Scenario:** Group 01 - Streetlight Repair  
 
