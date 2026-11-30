@@ -1,0 +1,10 @@
+101,LED Lamp Post,B,Operational
+105,Pedestrian Crossing Lamp,D,Needs Repair
+205,Market LED Driver,E,Needs Repair
+108,Main Lighting Cabinet,A,Operational
+112,Riverside Lamp Post,F,Needs Repair
+119,Plaza Floodlight,C,Operational
+124,Pedestrian Crossing Lamp,D,Needs Repair
+130,Mabini LED Driver,B,Operational
+142,Footbridge Solar Lamp,G,Needs Repair
+150,Riverside Lighting Cabinet,F,Operational

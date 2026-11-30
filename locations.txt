@@ -1,0 +1,15 @@
+LOCATIONS
+A,Lighting Depot
+B,Mabini Avenue
+C,Public Plaza
+D,School Crossing
+E,Market Road
+F,Riverside Walk
+G,Closed Footbridge
+LINKS
+A,B
+B,C
+C,D
+D,E
+E,F
+A,E
